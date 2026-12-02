@@ -1,0 +1,7 @@
+Tag,Component
+"1A, 2A",Double-acting cylinders
+"1V1, 2V1","5/2 solenoid valves, spring return (Y1, Y2)"
+a0…b1,End-position sensors (reed switches)
+S1,"START push-button, NO"
+K1–K3,"24 V relays (cycle, B-extend, B-done memory)"
+0Z1,Service unit + air supply

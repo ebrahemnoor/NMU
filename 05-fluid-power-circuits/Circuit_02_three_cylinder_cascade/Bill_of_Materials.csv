@@ -1,0 +1,7 @@
+Tag,Component
+1A–3A,"Double-acting cylinders A, B, C"
+VA–VC,5/2 double-pilot valves (memory)
+0V1,5/2 double-pilot group selector
+a0…c1,"3/2 roller limit valves, NC (×6)"
+0S1,"3/2 push-button START, NC"
+0Z1,Service unit + compressed-air supply

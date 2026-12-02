@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+*.SLDPRT binary
+*.SLDASM binary
+*.STL binary
+*.x_t binary
+*.slx binary
+*.mat binary
+*.mp4 binary

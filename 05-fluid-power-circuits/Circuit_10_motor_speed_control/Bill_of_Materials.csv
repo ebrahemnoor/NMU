@@ -1,0 +1,7 @@
+Tag,Component
+0P1,Fixed-displacement pump + electric motor
+0Z1,Suction filter
+0V1,Pressure-relief valve
+1V2,Pressure-compensated flow control + check
+1V1,"4/3 directional valve, lever, spring-centred"
+1M,Bidirectional hydraulic motor

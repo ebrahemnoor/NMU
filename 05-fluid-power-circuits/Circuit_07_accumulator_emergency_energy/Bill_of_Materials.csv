@@ -1,0 +1,10 @@
+Tag,Component
+0P1,Pump + electric motor
+0V1,Pressure-relief valve
+0V2,Check valve (pump protection)
+0V3,Shut-off / needle valve (charging)
+0V4,Check valve (discharge)
+0Z2,Accumulator + gauge
+0V5,Dump valve to tank
+1V1,"4/3 solenoid valve, closed centre"
+1A,Double-acting cylinder

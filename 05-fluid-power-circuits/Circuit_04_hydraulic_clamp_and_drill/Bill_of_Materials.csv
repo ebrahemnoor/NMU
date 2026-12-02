@@ -1,0 +1,8 @@
+Tag,Component
+0P1,"Pump + motor, suction filter"
+0V1,System relief valve
+1V1,"4/3 solenoid valve, tandem centre"
+1V2,Sequence valve + check (clamp → drill)
+1V3,Sequence valve + check (drill → unclamp)
+1A,Clamp cylinder
+2A,Drill-feed cylinder

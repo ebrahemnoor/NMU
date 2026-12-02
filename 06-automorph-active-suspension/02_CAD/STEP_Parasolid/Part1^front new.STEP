@@ -1,0 +1,32 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION (( 'STEP AP214' ),
+    '1' );
+FILE_NAME ('Part1^front new.STEP',
+    '2026-05-22T05:48:24',
+    ( '' ),
+    ( '' ),
+    'SwSTEP 2.0',
+    'SolidWorks 2025',
+    '' );
+FILE_SCHEMA (( 'AUTOMOTIVE_DESIGN' ));
+ENDSEC;
+
+DATA;
+#1 = PRODUCT_RELATED_PRODUCT_CATEGORY ( 'part', '', ( #5 ) ) ;
+#2 = PRODUCT_DEFINITION_SHAPE ( 'NONE', 'NONE',  #6 ) ;
+#3 = APPLICATION_PROTOCOL_DEFINITION ( 'draft international standard', 'automotive_design', 1998, #11 ) ;
+#4 = PRODUCT_DEFINITION_CONTEXT ( 'detailed design', #11, 'design' ) ;
+#5 = PRODUCT ( 'Part1^front new', 'Part1^front new', '', ( #7 ) ) ;
+#6 = PRODUCT_DEFINITION ( 'General', '', #12, #4 ) ;
+#7 = PRODUCT_CONTEXT ( 'NONE', #8, 'mechanical' ) ;
+#8 = APPLICATION_CONTEXT ( 'automotive_design' ) ;
+#9 = AXIS2_PLACEMENT_3D ( 'NONE', #10, #14, #15 ) ;
+#10 = CARTESIAN_POINT ( 'NONE',  ( 0.000000000000000000, 0.000000000000000000, 0.000000000000000000 ) ) ;
+#11 = APPLICATION_CONTEXT ( 'automotive_design' ) ;
+#12 = PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE ( 'Symmetric', '', #5, .NOT_KNOWN. ) ;
+#13 = APPLICATION_PROTOCOL_DEFINITION ( 'draft international standard', 'automotive_design', 1998, #8 ) ;
+#14 = DIRECTION ( 'NONE',  ( 0.000000000000000000, 0.000000000000000000, 1.000000000000000000 ) ) ;
+#15 = DIRECTION ( 'NONE',  ( 1.000000000000000000, 0.000000000000000000, 0.000000000000000000 ) ) ;
+ENDSEC;
+END-ISO-10303-21;

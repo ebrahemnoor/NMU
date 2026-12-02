@@ -1,0 +1,9 @@
+Tag,Component
+0Z1,"Compressed-air supply, 6 bar"
+0Z2,"Service unit (filter, regulator)"
+"1S1, 1S2","3/2 push-button valves, NC"
+1V1,Two-pressure valve (AND)
+1V2,5/2 double-pilot valve
+1V3,"Pressure sequence valve, 4 bar"
+"1V4, 1V5",One-way flow control valves
+1A,Double-acting cylinder

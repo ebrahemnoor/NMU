@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-04042024-000820";"";
+"REFERENCE";"22284150";"";
+"TraceParts.PartTitle";"KK 254";"";
+"TraceParts.InstanceId";"90-04042024-0008202N3XX9WWY2MK673V115V3T3RA";"";
+"SUPPLIER";"Molex";"";
+"DESIGN";"KK 254 Breakaway Header, Vertical, 15 Circuits, Tin (Sn) Plating, Mating Pin Length 6.09mm, Bag";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.3";"";
