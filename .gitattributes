@@ -5,3 +5,5 @@
 *.slx binary
 *.mat binary
 *.mp4 binary
+*.bas linguist-detectable=false
+*.m linguist-language=MATLAB
