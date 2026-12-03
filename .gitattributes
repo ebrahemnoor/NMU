@@ -7,3 +7,4 @@
 *.mp4 binary
 *.bas linguist-detectable=false
 *.m linguist-language=MATLAB
+02-cad-drawings/solidworks-macros/** linguist-vendored
